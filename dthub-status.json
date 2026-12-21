@@ -1,21 +1,40 @@
 {
-  "enabled": true,
-  "versao_minima": "1.1.514",
-  "mensagem": "",
-  "usuarios_bloqueados": [],
-  "migracao": {
-    "ligada": true,
-    "so_usuarios": [],
-    "_nota": "piloto: so quem esta em so_usuarios migra pro modelo sem executavel proprio. Para parar TODO MUNDO na proxima verificacao, troque por \"migracao\": false — sem publicar release nenhuma."
-  },
   "barra_titulo": {
     "enabled": false,
     "ligar": true
   },
   "base_projetos": {
-    "fonte": "api",
     "espelho_por": [
       "jean.dezorzi@sp.senai.br"
+    ],
+    "fonte": "api"
+  },
+  "migracao": {
+    "_nota": "piloto: so quem esta em so_usuarios migra pro modelo sem executavel proprio. Para parar TODO MUNDO na proxima verificacao, troque por \"migracao\": false — sem publicar release nenhuma.",
+    "ligada": true,
+    "so_usuarios": []
+  },
+  "enabled": true,
+  "versao_minima": "1.1.400",
+  "mensagem": "",
+  "aviso": "",
+  "usuarios_bloqueados": [],
+  "presenca": {
+    "enabled": true
+  },
+  "auditoria": {
+    "rede": true,
+    "geo": true
+  },
+  "uso": {
+    "enabled": true
+  },
+  "abertura": {
+    "frases": [
+      {
+        "texto": "simples e complexo",
+        "ativa": true
+      }
     ]
   }
 }
