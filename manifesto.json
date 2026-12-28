@@ -1,20 +1,20 @@
 {
-  "versao": "1.1.544",
-  "gerado": "2026-12-28 17:09",
+  "versao": "1.1.545",
+  "gerado": "2026-12-28 19:52",
   "partes": {
     "runtime": {
       "versao": "rt-d4ffeab6b831",
-      "zip": "DTHub-completo-1.1.544.zip",
-      "sha256": "7086539b3935e3ea0f872aae297c3e48e3d376547d1dea0901592ea56f64491f",
-      "bytes": 264120630,
-      "url": "https://github.com/jeandezorzi/dthub-releases/releases/download/v1.1.544/DTHub-completo-1.1.544.zip"
+      "zip": "DTHub-completo-1.1.545.zip",
+      "sha256": "0ef3d3e5ccd3509ca2fd4dd40ca730b68a12042b10b2930db7fa24ba447b5916",
+      "bytes": 264124112,
+      "url": "https://github.com/jeandezorzi/dthub-releases/releases/download/v1.1.545/DTHub-completo-1.1.545.zip"
     },
     "app": {
-      "versao": "1.1.544",
-      "zip": "DTHub-app-1.1.544.zip",
-      "sha256": "2a5449425b697bfb43f74629d4099e738670e1d9a3b2068ee2fa5458de9a0bb8",
-      "bytes": 40319009,
-      "url": "https://github.com/jeandezorzi/dthub-releases/releases/download/v1.1.544/DTHub-app-1.1.544.zip"
+      "versao": "1.1.545",
+      "zip": "DTHub-app-1.1.545.zip",
+      "sha256": "76e086b9470384f7fbe6a687683864230c2a799356494184f8b8a380d141c90c",
+      "bytes": 40322491,
+      "url": "https://github.com/jeandezorzi/dthub-releases/releases/download/v1.1.545/DTHub-app-1.1.545.zip"
     },
     "libs": {
       "versao": "libs-4b90688cb4b7",
